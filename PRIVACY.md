@@ -1,6 +1,6 @@
 # Privacyverklaring
 
-Laatst bijgewerkt: 23 september 2026
+Laatst bijgewerkt: 12 december 2026
 
 ## Doel en reikwijdte
 
@@ -25,7 +25,11 @@ OAuth-clientgegevens en het refresh-token worden uitsluitend lokaal opgeslagen i
 
 ## Delen en verkoop
 
-Nest-gegevens worden niet verkocht, verhuurd, gebruikt voor advertenties of gedeeld met externe partijen. De gegevens worden niet gebruikt om een openbaar profiel van bewoners te maken.
+Voor de optionele stemproef kan de eigenaar per aanvraag één korte, kwalitatieve samenvatting van een waargenomen temperatuur- of vochtverandering naar de OpenAI API sturen. De proef toont vooraf de zin die wordt verstuurd. OpenAI verwerkt de zin uitsluitend voor een voorstel voor de formulering. Exacte waarden, tijdstippen, de meetgeschiedenis, Google-identificaties, autorisatiegegevens en andere huisgegevens blijven buiten deze uitwisseling.
+
+De aanvraag vraagt OpenAI de reactie niet voor later API-gebruik op te slaan (`store: false`). OpenAI gebruikt API-invoer standaard niet voor modeltraining. Onder de standaardinstellingen kunnen API-gegevens tot 30 dagen worden bewaard voor misbruikcontrole, behoudens toepasselijke uitzonderingen. Zie [OpenAI's uitleg over API-gegevens](https://developers.openai.com/api/docs/guides/your-data). De eigenaar kan de proef eenvoudig achterwege laten door de aanvraag niet te verzenden.
+
+Nest-gegevens worden niet verkocht, verhuurd of gebruikt voor advertenties of openbare bewonersprofielen. Het gebruik van informatie ontvangen via Google API's voldoet aan het [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), inclusief de Limited Use-vereisten.
 
 ## Alleen-lezen ontwerp
 
